@@ -1,7 +1,5 @@
 # When Perfect Is Wrong: A Reproduction and Leakage Audit of a Bank Customer Churn Prediction Pipeline
 
-**Louis Lu** — Smith School of Business, Queen's University · Manager, Partnership Analytics, XR EdTech Inc., Toronto
-
 📄 **Full report:** [`technical_report.pdf`](technical_report.pdf) (source: [`technical_report.md`](technical_report.md))
 🔖 **DOI:** [10.5281/zenodo.24946543](https://doi.org/10.5281/zenodo.24946543) (v1.0.0, archived on Zenodo)
 
