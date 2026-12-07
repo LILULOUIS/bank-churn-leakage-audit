@@ -1,0 +1,105 @@
+{
+  "corrected_GBM_default": {
+    "acc": 0.9163,
+    "auc": 0.8816,
+    "pr_auc": 0.5138,
+    "bal_acc": 0.6402,
+    "f1": 0.4149,
+    "precision": 0.7033,
+    "recall": 0.2943,
+    "cm": [
+      [
+        3822,
+        54
+      ],
+      [
+        307,
+        128
+      ]
+    ],
+    "lift_top10pct": 4.78
+  },
+  "corrected_LR_balanced": {
+    "acc": 0.7388,
+    "auc": 0.8511,
+    "pr_auc": 0.4,
+    "bal_acc": 0.7782,
+    "f1": 0.39,
+    "precision": 0.2551,
+    "recall": 0.8276,
+    "cm": [
+      [
+        2825,
+        1051
+      ],
+      [
+        75,
+        360
+      ]
+    ],
+    "lift_top10pct": 4.0
+  },
+  "corrected_GBM_tuned": {
+    "acc": 0.9158,
+    "auc": 0.8818,
+    "pr_auc": 0.5233,
+    "bal_acc": 0.6389,
+    "f1": 0.4117,
+    "precision": 0.6978,
+    "recall": 0.292,
+    "cm": [
+      [
+        3821,
+        55
+      ],
+      [
+        308,
+        127
+      ]
+    ],
+    "lift_top10pct": 4.85
+  },
+  "tuned_params": {
+    "max_depth": 3,
+    "min_samples_split": 200,
+    "n_estimators": 100
+  },
+  "tuned_cv_auc": 0.8536,
+  "top_features": {
+    "ASSET_CUR_ALL_BAL": 0.4017,
+    "ASSET_MON_AVG_BAL": 0.073,
+    "SAV_SLOPE": 0.0648,
+    "TOTAL_ACCT_TX_AMT": 0.0595,
+    "LOCAL_OVEONEYR_FF_SLOPE": 0.0511,
+    "LOCAL_OVEONEYR_FF_MON_AVG_BAL": 0.0226,
+    "LOCAL_SAV_SLOPE": 0.0198,
+    "hnd_price": 0.0188,
+    "RATIO_0": 0.0184,
+    "RATIO_2": 0.0162,
+    "AGE": 0.0157,
+    "LOCAL_FIX_MON_AVG_BAL": 0.0152,
+    "LOCAL_CUR_SAV_SLOPE": 0.0117,
+    "last_swap": 0.0105,
+    "TOTAL_LOCAL_MON_AVG_BAL": 0.0094
+  },
+  "leakyTE_GBM_default": {
+    "acc": 0.919,
+    "auc": 0.9001,
+    "pr_auc": 0.5662,
+    "bal_acc": 0.6642,
+    "f1": 0.4622,
+    "precision": 0.7009,
+    "recall": 0.3448,
+    "cm": [
+      [
+        3812,
+        64
+      ],
+      [
+        285,
+        150
+      ]
+    ],
+    "lift_top10pct": 5.17
+  }
+}
