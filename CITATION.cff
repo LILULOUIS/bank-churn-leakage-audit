@@ -1,11 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the technical report."
 title: "When Perfect Is Wrong: A Reproduction and Leakage Audit of a Bank Customer Churn Prediction Pipeline, with a Corrected Evaluation and a Multi-Agent Retention Extension"
-type: report
 authors:
   - family-names: Lu
     given-names: Louis
     affiliation: "Smith School of Business, Queen's University"
-year: 2026
+date-released: 2026-12-07
 doi: 10.5281/zenodo.24946543
 license: CC-BY-4.0
