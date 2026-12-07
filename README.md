@@ -3,7 +3,7 @@
 **Louis Lu** — Smith School of Business, Queen's University · Manager, Partnership Analytics, XR EdTech Inc., Toronto
 
 📄 **Full report:** [`technical_report.pdf`](technical_report.pdf) (source: [`technical_report.md`](technical_report.md))
-🔖 **DOI:** *(added on the Zenodo-archived release)*
+🔖 **DOI:** [10.5281/zenodo.24946543](https://doi.org/10.5281/zenodo.24946543) (v1.0.0, archived on Zenodo)
 
 ## What this is
 
@@ -47,7 +47,7 @@ python code/reproduction_check.py
 
 ## Citation
 
-Lu, L. (2026). *When Perfect Is Wrong: A Reproduction and Leakage Audit of a Bank Customer Churn Prediction Pipeline, with a Corrected Evaluation and a Multi-Agent Retention Extension.* Technical report. Zenodo. *(DOI added on release.)*
+Lu, L. (2026). *When Perfect Is Wrong: A Reproduction and Leakage Audit of a Bank Customer Churn Prediction Pipeline, with a Corrected Evaluation and a Multi-Agent Retention Extension.* Technical report. Zenodo. https://doi.org/10.5281/zenodo.24946543
 
 ## License
 
