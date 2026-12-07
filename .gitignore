@@ -1,0 +1,4 @@
+# Teaching-case data is not redistributed
+data/*.csv
+__pycache__/
+*.pyc
